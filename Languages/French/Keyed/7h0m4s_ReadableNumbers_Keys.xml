@@ -2,28 +2,28 @@
 <LanguageData>
 
 	
-	<ReadableNumbers_Option_Mod_Name>Nombres Lisibles</ReadableNumbers_Option_Mod_Name>
+	<ReadableNumbers_Option_Mod_Name>Nombres lisibles</ReadableNumbers_Option_Mod_Name>
 	
 	
-	<ReadableNumbers_Option_Heading>Paramètres Généraux</ReadableNumbers_Option_Heading>
+	<ReadableNumbers_Option_Heading>Paramètres généraux</ReadableNumbers_Option_Heading>
 	<ReadableNumbers_Option_Enable>Activer les nombres lisibles</ReadableNumbers_Option_Enable>
 	<ReadableNumbers_Option_RestoreDefault>Restaurer les paramètres par défaut</ReadableNumbers_Option_RestoreDefault>
-	<ReadableNumbers_Option_Debug>Mode Débogage</ReadableNumbers_Option_Debug>
+	<ReadableNumbers_Option_Debug>Mode débogage</ReadableNumbers_Option_Debug>
 	<ReadableNumbers_Option_FormatAllNumbers>Appliquer le format décimal à tous les nombres</ReadableNumbers_Option_FormatAllNumbers>
-	<ReadableNumbers_Option_MinimumDigitsForSeparatorFormatting>Nombre minimal de chiffres pour appliquer les séparateurs : {0}</ReadableNumbers_Option_MinimumDigitsForSeparatorFormatting>
+	<ReadableNumbers_Option_MinimumDigitsForSeparatorFormatting>Nombre minimal de chiffres pour appliquer les séparateurs : {0}</ReadableNumbers_Option_MinimumDigitsForSeparatorFormatting>
 
-	<ReadableNumbers_SeparatorCharacter_Heading>Séparateurs et Décimaux</ReadableNumbers_SeparatorCharacter_Heading>
-	<ReadableNumbers_SeparatorCharacter_Label>Sélectionner le format souhaité :</ReadableNumbers_SeparatorCharacter_Label>
-	<ReadableNumbers_SeparatorCharacter_Comma_Period>Virgule comme séparateur | Point comme décimal</ReadableNumbers_SeparatorCharacter_Comma_Period>
-	<ReadableNumbers_SeparatorCharacter_Period_Comma>Point comme séparateur | Virgule comme décimal</ReadableNumbers_SeparatorCharacter_Period_Comma>
-	<ReadableNumbers_SeparatorCharacter_Space_Period>Espace comme séparateur | Point comme décimal</ReadableNumbers_SeparatorCharacter_Space_Period>
-	<ReadableNumbers_SeparatorCharacter_Space_Comma>Espace comme séparateur | Virgule comme décimal</ReadableNumbers_SeparatorCharacter_Space_Comma>
-	<ReadableNumbers_SeparatorCharacter_Apostrophe_Period>Apostrophe comme séparateur | Point comme décimal</ReadableNumbers_SeparatorCharacter_Apostrophe_Period>
-	<ReadableNumbers_SeparatorCharacter_Apostrophe_Comma>Apostrophe comme séparateur | Virgule comme décimal</ReadableNumbers_SeparatorCharacter_Apostrophe_Comma>
-	<ReadableNumbers_SeparatorCharacter_Custom>Séparateur personnalisé | Décimal personnalisé</ReadableNumbers_SeparatorCharacter_Custom>
-	<ReadableNumbers_SeparatorCharacter_Custom_Warning_Label>Avertissement : L'utilisation de séparateurs et de décimaux personnalisés peut provoquer des bogues visuels. Utilisez à vos risques et périls.</ReadableNumbers_SeparatorCharacter_Custom_Warning_Label>
-	<ReadableNumbers_SeparatorCharacter_Custom_Separator>Séparateur personnalisé :</ReadableNumbers_SeparatorCharacter_Custom_Separator>
-	<ReadableNumbers_SeparatorCharacter_Custom_Decimal>Décimal personnalisé :</ReadableNumbers_SeparatorCharacter_Custom_Decimal>
+	<ReadableNumbers_SeparatorCharacter_Heading>Séparateurs et décimales</ReadableNumbers_SeparatorCharacter_Heading>
+	<ReadableNumbers_SeparatorCharacter_Label>Sélectionner le format souhaité :</ReadableNumbers_SeparatorCharacter_Label>
+	<ReadableNumbers_SeparatorCharacter_Comma_Period>Virgule comme séparateur | Point comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Comma_Period>
+	<ReadableNumbers_SeparatorCharacter_Period_Comma>Point comme séparateur | Virgule comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Period_Comma>
+	<ReadableNumbers_SeparatorCharacter_Space_Period>Espace comme séparateur | Point comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Space_Period>
+	<ReadableNumbers_SeparatorCharacter_Space_Comma>Espace comme séparateur | Virgule comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Space_Comma>
+	<ReadableNumbers_SeparatorCharacter_Apostrophe_Period>Apostrophe comme séparateur | Point comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Apostrophe_Period>
+	<ReadableNumbers_SeparatorCharacter_Apostrophe_Comma>Apostrophe comme séparateur | Virgule comme séparateur décimal</ReadableNumbers_SeparatorCharacter_Apostrophe_Comma>
+	<ReadableNumbers_SeparatorCharacter_Custom>Séparateur personnalisé | Séparateur décimal personnalisé</ReadableNumbers_SeparatorCharacter_Custom>
+	<ReadableNumbers_SeparatorCharacter_Custom_Warning_Label>Avertissement : les séparateurs personnalisés peuvent provoquer des bogues visuels. À vos risques et périls.</ReadableNumbers_SeparatorCharacter_Custom_Warning_Label>
+	<ReadableNumbers_SeparatorCharacter_Custom_Separator>Séparateur personnalisé :</ReadableNumbers_SeparatorCharacter_Custom_Separator>
+	<ReadableNumbers_SeparatorCharacter_Custom_Decimal>Séparateur décimal personnalisé :</ReadableNumbers_SeparatorCharacter_Custom_Decimal>
 
 	<ReadableNumbers_SeparatorGrouping_Heading>Groupement des chiffres</ReadableNumbers_SeparatorGrouping_Heading>
 	<ReadableNumbers_SeparatorGrouping_ThreeDigit>Trois chiffres</ReadableNumbers_SeparatorGrouping_ThreeDigit>
@@ -32,15 +32,15 @@
 	<ReadableNumbers_SeparatorGrouping_None>Aucun</ReadableNumbers_SeparatorGrouping_None>
 
 	<ReadableNumbers_Cache_Heading>Cache</ReadableNumbers_Cache_Heading>
-	<ReadableNumbers_Cache_Label>Cache :</ReadableNumbers_Cache_Label>
+	<ReadableNumbers_Cache_Label>Cache :</ReadableNumbers_Cache_Label>
 	<ReadableNumbers_Cache_Desc>Utilisé pour améliorer les performances en stockant les versions formatées des textes rencontrés précédemment.\n Le cache est effacé lorsque sa capacité maximale est atteinte, afin d'éviter une utilisation excessive de la mémoire ou de retarder la recherche de textes précédents</ReadableNumbers_Cache_Desc>
 	<ReadableNumbers_Cache_Enable>Activer le cache</ReadableNumbers_Cache_Enable>
 	<ReadableNumbers_Cache_MaxCapacity_Label>Capacité maximale du cache (100 - 1 000 000)</ReadableNumbers_Cache_MaxCapacity_Label>
 
 	<ReadableNumbers_BlackList_Heading>Liste noire</ReadableNumbers_BlackList_Heading>
-	<ReadableNumbers_Blacklist_Label>Texte mis sur liste noire :</ReadableNumbers_Blacklist_Label>
+	<ReadableNumbers_Blacklist_Label>Texte mis sur liste noire :</ReadableNumbers_Blacklist_Label>
 	<ReadableNumbers_Blacklist_Desc>Le texte du jeu contenant l'une de ces séquences de caractères restera dans son état d'origine</ReadableNumbers_Blacklist_Desc>
-	<ReadableNumbers_Blacklist_TextField>Ajouter un motif ici :</ReadableNumbers_Blacklist_TextField>
+	<ReadableNumbers_Blacklist_TextField>Ajouter un motif ici :</ReadableNumbers_Blacklist_TextField>
 	<ReadableNumbers_Blacklist_Add>Ajouter</ReadableNumbers_Blacklist_Add>
 	
 </LanguageData>
